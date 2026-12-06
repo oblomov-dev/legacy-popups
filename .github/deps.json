@@ -1,3 +1,6 @@
 {
-  "abap2UI5-addons/layout-management": { "branch": "main", "sha": "f6baf2a616d1490edfb24101e844bc708a37919c" }
+  "abap2UI5-addons/layout-management": {
+    "branch": "main",
+    "sha": "08f236f11563a98ad1666b1dd4a7446509052d71"
+  }
 }
