@@ -94,7 +94,7 @@ CLASS ltcl_test IMPLEMENTATION.
 
   METHOD msg_get_t_exception.
 
-    DATA(lx) = NEW z2ui5_cx_popup_error( val = `went wrong` ).
+    DATA(lx) = NEW z2ui5_cx_popup_error( `went wrong` ).
 
     DATA(lt_msg) = z2ui5_cl_popup_msgpopover=>msg_get_t( lx ).
 

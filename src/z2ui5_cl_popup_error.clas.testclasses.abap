@@ -27,7 +27,7 @@ CLASS ltcl_test IMPLEMENTATION.
 
   METHOD test_factory_util_error.
 
-    DATA(lx) = NEW z2ui5_cx_popup_error( val = `test error` ).
+    DATA(lx) = NEW z2ui5_cx_popup_error( `test error` ).
     DATA(lo_pop) = z2ui5_cl_popup_error=>factory( lx ).
     cl_abap_unit_assert=>assert_bound( lo_pop ).
 
@@ -35,7 +35,7 @@ CLASS ltcl_test IMPLEMENTATION.
 
   METHOD test_factory_custom.
 
-    DATA(lx) = NEW z2ui5_cx_popup_error( val = `custom error` ).
+    DATA(lx) = NEW z2ui5_cx_popup_error( `custom error` ).
     DATA(lo_pop) = z2ui5_cl_popup_error=>factory(
       x_root  = lx
       i_title = `My Error Title` ).
